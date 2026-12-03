@@ -1,4 +1,5 @@
-Write a codereview by diffing with the main branch (make sure it is up to date with origin).
+Write a codereview by diffing with the main branch (make sure it is up to date with origin) or the branch your pr is stacked up on.
+
 - output in markdown format
 - include these catagories: bug, performance, nit, typo, DX (i.e bad api's), UX (adapters, graphql etc in case thats a backend repo, and UI exp issues if thats a ui), code-smell 
 - always check whats the aproach of the repo to do things and review based on that.
@@ -6,7 +7,7 @@ Write a codereview by diffing with the main branch (make sure it is up to date w
 - sort by catagory, then severity: ![critical](https://www.gstatic.com/codereviewagent/critical.svg), ![high](https://www.gstatic.com/codereviewagent/high-priority.svg), ![medium](https://www.gstatic.com/codereviewagent/medium-priority.svg), ![medium](https://www.gstatic.com/codereviewagent/low-priority.svg),
 (USE the IMAGES)
 - write the output to REVIEW_<branch-name>__diff_main.md
-- do not write out the instructions u were provided at the header, the header should be very minimal, covering the goal of the PR.
+- do not write out the instructions u were provided at the header, the header should be very minimal, covering the goal of the PR and how it did its changes.
 
 ### example output
 
